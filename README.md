@@ -1,1 +1,1 @@
-# Reject-Inheritance
+# NoRi – Nord's Reject Inheritance
